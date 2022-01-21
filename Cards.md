@@ -1,8 +1,11 @@
-# Adding a card
+#Card System
+The card system in this game is based on some JSON files that sore the card data.
+Decks are created by a constructor.
 
+# Adding a card
 To add cards, just go to the ``masterDeck.json`` file and add some.
 
-Example card:
+## Example card:
 ```
 {
   "name": "Knight",
@@ -13,7 +16,7 @@ Example card:
   "desc": "This is a knight of knightville"
 }
 ```
-Example ``masterDeck.json``:
+## Example ``masterDeck.json``:
 ```
 {
   "cards": 
@@ -29,7 +32,7 @@ Example ``masterDeck.json``:
   ]
 }
 ```
-Example ``masterDeck.json`` with multiple cards:
+## Example ``masterDeck.json`` with multiple cards:
 ```
 {
   "cards": 
@@ -53,4 +56,28 @@ Example ``masterDeck.json`` with multiple cards:
   ]
 }
 ```
+
+# Creating a deck
+To create a deck, go to ``cardDecks.json``.
+## Example deck:
+```
+"Human": 
+{
+    "cards": 
+    [
+	{
+	    "name": "Knight",
+	    "type": 0,
+	    "mana": 2,
+	    "atk": 2,
+	    "hp": 2,
+	    "desc": "Knight"
+        }
+    ]
+}
+```
+
+
+# Validating JSON
 Paste your json into this site and validate it so that there are no errors: https://jsonlint.com/
+
