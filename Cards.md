@@ -76,8 +76,58 @@ To create a deck, go to ``cardDecks.json``.
     ]
 }
 ```
-
-
+## Example ``cardDecks.json``:
+```
+{
+    "Human": 
+    {
+        "cards": 
+        [
+	    {
+	        "name": "Knight",
+	        "type": 0,
+	        "mana": 2,
+	        "atk": 2,
+	        "hp": 2,
+	        "desc": "Knight"
+            }
+        ]
+    }
+}
+```
+## Example ``cardDecks.json`` with multiple decks:
+```
+{
+    "Human": 
+    {
+        "cards": 
+        [
+	    {
+	        "name": "Knight",
+	        "type": 0,
+	        "mana": 2,
+	        "atk": 2,
+	        "hp": 2,
+	        "desc": "Knight"
+            }
+        ]
+    }
+    "Undead": 
+    {
+        "cards": 
+        [
+	    {
+	        "name": "Zombie",
+	        "type": 9,
+	        "mana": 2,
+	        "atk": 2,
+	        "hp": 2,
+	        "desc": "Zombie"
+            }
+        ]
+    }
+}
+```
 # Validating JSON
 Paste your json into this site and validate it so that there are no errors: https://jsonlint.com/
 
